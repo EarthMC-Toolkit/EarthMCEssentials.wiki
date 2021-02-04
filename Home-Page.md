@@ -11,4 +11,4 @@
 
 If you have any problems with installing, you can get support in the mods section of our Discord [here](https://discord.gg/MteFjeBprS)
 
-If you encounter a bug, report it in the #mod-bugs channel in our discord above, or create an issue on the [Issue Tracker](https://github.com/Warriorrrr/EarthMCEssentials
+If you encounter a bug, report it in the #mod-bugs channel in our discord above, or create an issue on the [Issue Tracker](https://github.com/Warriorrrr/EarthMCEssentials)
