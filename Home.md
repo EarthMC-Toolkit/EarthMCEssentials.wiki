@@ -1,5 +1,17 @@
 # EarthMC Essentials Home Page
 
+### About
+
+EarthMC Essentials is a mod designed as an add-on for [EarthMC](https://earthmc.net/) with features such as:
+- Commands
+  - /queuesize, /nationinfo, /towninfo, /townless & /nearby.
+  - Use /townless inviteAll to quickly invite townless people to your town!
+- Overlays
+  - Townless overlay: All online townless players are shown on your screen.
+  - Nearby players overlay: Tired of checking the dynmap for players near you 24/7? See anyone who's close to you, in-game.
+- Fully configurable
+  - Pressing f4 (default) opens up the configuration screen.
+
 ### Installation Guide
 #### Here's how to install the mod (For brand new users):
 
